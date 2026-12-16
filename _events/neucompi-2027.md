@@ -6,7 +6,7 @@ category: special-session
 type: Special Session
 venue: "IEEE CEC"
 location: "Edinburgh, Scotland, UK "
-deadline: 2026-02-28
+deadline: 2027-02-28
 website: "https://ieeecec.org/2027"
 registration: "https://ieeecec.org/2027"
 submission: "https://edas.info/N35695"
@@ -75,16 +75,16 @@ We welcome works, mainly but not limited to, the following subfields:
 - Final Paper Submission & Early Registration Deadline: May 01, 2027
 - IEEE CEC 2027 @ Edinburgh, Scotland, UK: July 25-28, 2027
 
-<div style="position: relative; display: inline-block; text-align: center; padding: 10px 14px; border: 1px solid #548444; border-radius: 6px; background: #9ad37c; cursor: help;">
+<div style="position: relative; display: block; width: fit-content; margin: 0 auto; text-align: center; padding: 10px 14px; border: 1px solid #548444; border-radius: 6px; background: #9ad37c; cursor: auto;">
   For further details, please visit: <a href="https://ieeecec.org/2027">https://ieeecec.org/2027</a>
-  <span style="visibility: hidden; opacity: 0; position: absolute; z-index: 10; width: 230px; bottom: 125%; left: 50%; transform: translateX(-50%); padding: 8px 10px; border-radius: 6px; background: #333; color: #fff; text-align: center; transition: opacity 0.2s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+  <span style="visibility: hidden; opacity: 0; position: absolute; z-index: 10; width: 230px; bottom: 125%; left: 50%; transform: translateX(-50%); padding: 8px 10px; border-radius: 6px; background: #333; color: #fff; text-align: center; transition: opacity 0.2s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.9);">
     Visit the official IEEE CEC 2027 conference website
   </span>
 </div>
 
-<div style="position: relative; display: inline-block; text-align: center; padding: 10px 14px; border: 1px solid #548444; border-radius: 6px; background: #9ad37c; cursor: help;">
+<div style="position: relative; display: block; width: fit-content; margin: 0 auto; text-align: center; padding: 10px 14px; border: 1px solid #548444; border-radius: 6px; background: #9ad37c; cursor: auto;">
   For submitting a paper: <a href="https://edas.info/N35695">https://edas.info/N35695</a>
-  <span style="visibility: hidden; opacity: 0; position: absolute; z-index: 10; width: 230px; bottom: 125%; left: 50%; transform: translateX(-50%); padding: 8px 10px; border-radius: 6px; background: #333; color: #fff; text-align: center; transition: opacity 0.2s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+  <span style="visibility: hidden; opacity: 0; position: absolute; z-index: 10; width： 230px; bottom: 125%; left: 50%; transform: translateX(-50%); padding: 8px 10px; border-radius: 6px; background: #333; color： #fff; text-align: center; transition： opacity 0.2s ease; box-shadow： 0 2px 8px rgba(0,0,0,0.9);">
     Visit the official IEEE CEC 2027 conference website
   </span>
 </div>
