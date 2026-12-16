@@ -75,9 +75,23 @@ We welcome works, mainly but not limited to, the following subfields:
 - Final Paper Submission & Early Registration Deadline: May 01, 2027
 - IEEE CEC 2027 @ Edinburgh, Scotland, UK: July 25-28, 2027
 
-> For further details, please visit: https://ieeecec.org/2027
+<div style="position: relative; display: inline-block; text-align: center; padding: 10px 14px; border: 1px solid #548444; border-radius: 6px; background: #9ad37c; cursor: help;">
+  For further details, please visit: <a href="https://ieeecec.org/2027">https://ieeecec.org/2027</a>
+  <span style="visibility: hidden; opacity: 0; position: absolute; z-index: 10; width: 230px; bottom: 125%; left: 50%; transform: translateX(-50%); padding: 8px 10px; border-radius: 6px; background: #333; color: #fff; text-align: center; transition: opacity 0.2s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+    Visit the official IEEE CEC 2027 conference website
+  </span>
+  <span onmouseover="this.previousElementSibling.style.visibility='visible'; this.previousElementSibling.style.opacity='1';" onmouseout="this.previousElementSibling.style.visibility='hidden'; this.previousElementSibling.style.opacity='0';"></span>
+</div>
 
-> For submitting a paper: https://edas.info/N35695
+<br>
+
+<div style="position: relative; display: inline-block; text-align: center; padding: 10px 14px; border: 1px solid #548444; border-radius: 6px; background: #9ad37c; cursor: help;">
+  For submitting a paper: <a href="https://edas.info/N35695">https://edas.info/N35695</a>
+  <span style="visibility: hidden; opacity: 0; position: absolute; z-index: 10; width: 230px; bottom: 125%; left: 50%; transform: translateX(-50%); padding: 8px 10px; border-radius: 6px; background: #333; color: #fff; text-align: center; transition: opacity 0.2s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+    Visit the official IEEE CEC 2027 conference website
+  </span>
+  <span onmouseover="this.previousElementSibling.style.visibility='visible'; this.previousElementSibling.style.opacity='1';" onmouseout="this.previousElementSibling.style.visibility='hidden'; this.previousElementSibling.style.opacity='0';"></span>
+</div>
 
 # Organisers
 
@@ -94,6 +108,8 @@ We welcome works, mainly but not limited to, the following subfields:
 </div>
   </div>
 </div>
+
+<br>
 
 <div style="display: flex; align-items: flex-start; gap: 20px;">
   <img src="/assets/images/collaborators/pic-talbi.png" alt="El-Ghazali Talbi" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover;">
