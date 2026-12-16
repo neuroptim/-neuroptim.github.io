@@ -80,18 +80,16 @@ We welcome works, mainly but not limited to, the following subfields:
   <span style="visibility: hidden; opacity: 0; position: absolute; z-index: 10; width: 230px; bottom: 125%; left: 50%; transform: translateX(-50%); padding: 8px 10px; border-radius: 6px; background: #333; color: #fff; text-align: center; transition: opacity 0.2s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
     Visit the official IEEE CEC 2027 conference website
   </span>
-  <span onmouseover="this.previousElementSibling.style.visibility='visible'; this.previousElementSibling.style.opacity='1';" onmouseout="this.previousElementSibling.style.visibility='hidden'; this.previousElementSibling.style.opacity='0';"></span>
 </div>
-
-<br>
 
 <div style="position: relative; display: inline-block; text-align: center; padding: 10px 14px; border: 1px solid #548444; border-radius: 6px; background: #9ad37c; cursor: help;">
   For submitting a paper: <a href="https://edas.info/N35695">https://edas.info/N35695</a>
   <span style="visibility: hidden; opacity: 0; position: absolute; z-index: 10; width: 230px; bottom: 125%; left: 50%; transform: translateX(-50%); padding: 8px 10px; border-radius: 6px; background: #333; color: #fff; text-align: center; transition: opacity 0.2s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
     Visit the official IEEE CEC 2027 conference website
   </span>
-  <span onmouseover="this.previousElementSibling.style.visibility='visible'; this.previousElementSibling.style.opacity='1';" onmouseout="this.previousElementSibling.style.visibility='hidden'; this.previousElementSibling.style.opacity='0';"></span>
 </div>
+
+<br>
 
 # Organisers
 
