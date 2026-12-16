@@ -82,19 +82,29 @@ We welcome works, mainly but not limited to, the following subfields:
 # Organisers
 
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="/assets/images/collaborators/pic-cruz.png" alt="Jorge M. Cruz-Duarte" style="width: 150px; height: auto;">
+  <img src="/assets/images/collaborators/pic-cruz.png" alt="Jorge M. Cruz-Duarte" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover;">
   <div>
     <strong>Jorge M. Cruz-Duarte</strong> is a Postdoctoral Researcher at the Equipe de Recherche Bonus, Centre Inria de l'Université de Lille. His research spans neuromorphic computing, metaheuristic optimisation, and automated algorithm design and configuration. He chairs the IEEE Computational Intelligence Society Task Force on Automated Algorithm Design, Configuration and Selection, and serves as an IEEE Computer Society Distinguished Visitor (2025-2027).
 
-[Email](mailto:jorge.cruz-duarte@univ-lille.fr) | [Website](https://jcrvz.co/) | [Google Scholar](https://scholar.google.com/citations?user=jpu4kWUAAAAJ) | [DBLP](https://dblp.org/pid/178/0401.html)
+<div align="center">
+  <a href="mailto:jorge.cruz-duarte@univ-lille.fr">Email</a> |
+  <a href="https://jcrvz.co/">Website</a> |
+  <a href="https://scholar.google.com/citations?user=jpu4kWUAAAAJ">Google Scholar</a> |
+  <a href="https://dblp.org/pid/178/0401.html">DBLP</a>
+</div>
   </div>
 </div>
 
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="/assets/images/collaborators/pic-talbi.png" alt="El-Ghazali Talbi" style="width: 150px; height: auto;">
+  <img src="/assets/images/collaborators/pic-talbi.png" alt="El-Ghazali Talbi" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover;">
   <div>
     <strong>El-Ghazali Talbi</strong> is a full Professor at the University of Lille. His research interests include metaheuristics, computational intelligence, parallel and distributed optimisation, learning-based optimisation, and neuromorphic computing. He has authored more than 250 international publications, including journal and conference papers, and has delivered 52 keynotes and tutorials. With a h-index of 67 and over 24,000 citations, he is globally recognised for his contributions to computational intelligence and large-scale optimisation.
 
-[Email](mailto:el-ghazali.talbi@univ-lille.fr) | [Website](https://pro.univ-lille.fr/el-ghazali-talbi) | [Google Scholar](https://scholar.google.com/citations?user=EwopEzgAAAAJ) | [DBLP](https://dblp.org/pid/74/3045.html)
-    </div>
+<div align="center">
+  <a href="mailto:el-ghazali.talbi@univ-lille.fr">Email</a> |
+  <a href="https://pro.univ-lille.fr/el-ghazali-talbi">Website</a> |
+  <a href="https://scholar.google.com/citations?user=EwopEzgAAAAJ">Google Scholar</a> |
+  <a href="https://dblp.org/pid/74/3045.html">DBLP</a>
+</div>
+  </div>
 </div>
